@@ -13,3 +13,4 @@
 # limitations under the License.
 
 add_lunch_combo aosp_armv7_binder32-user
+add_lunch_combo aosp_armv7_binder64-user
